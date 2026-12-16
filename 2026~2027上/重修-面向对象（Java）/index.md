@@ -26,7 +26,7 @@
 
 界面内容是英文的，可使用Edge浏览器自带的翻译功能，一键自动全局翻译为中文。
 
-<img src="./images/oop-home.jpg" width="600em">
+<img src="./images/oop-home.jpg" width="1000em">
 
 ---
 
